@@ -1,0 +1,16 @@
+{
+  "division": "32",
+  "title": { "en": "Energy Generation & Storage" },
+  "sections": [
+    { "key": "32.00", "title": { "en": "Energy generation and storage — general" } },
+    { "key": "32.01", "title": { "en": "Solar photovoltaic systems" } },
+    { "key": "32.02", "title": { "en": "Solar thermal and collectors" } },
+    { "key": "32.03", "title": { "en": "Wind turbine installation" } },
+    { "key": "32.04", "title": { "en": "Combined heat and power (CHP) plant" } },
+    { "key": "32.05", "title": { "en": "Battery energy storage systems" } },
+    { "key": "32.06", "title": { "en": "Geothermal and ground-source energy" } },
+    { "key": "32.07", "title": { "en": "Grid connection and export infrastructure" } },
+    { "key": "32.08", "title": { "en": "EV charging infrastructure" } },
+    { "key": "32.09", "title": { "en": "Other energy generation and storage" } }
+  ]
+}

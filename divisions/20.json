@@ -1,0 +1,17 @@
+{
+  "division": "20",
+  "title": { "en": "Plumbing & Drainage" },
+  "sections": [
+    { "key": "20.00", "title": { "en": "Plumbing and drainage — general" } },
+    { "key": "20.01", "title": { "en": "Domestic hot and cold water services" } },
+    { "key": "20.02", "title": { "en": "Sanitaryware and fixtures / fittings" } },
+    { "key": "20.03", "title": { "en": "Soil, waste and above-ground drainage" } },
+    { "key": "20.04", "title": { "en": "Below-ground foul and surface-water drainage" } },
+    { "key": "20.05", "title": { "en": "Rainwater harvesting and greywater reuse" } },
+    { "key": "20.06", "title": { "en": "Gas installation and pipework" } },
+    { "key": "20.07", "title": { "en": "Hot water generation and storage" } },
+    { "key": "20.08", "title": { "en": "Pumps, boosting and pressurisation" } },
+    { "key": "20.09", "title": { "en": "Insulation and lagging to pipework" } },
+    { "key": "20.10", "title": { "en": "Other plumbing and drainage" } }
+  ]
+}
